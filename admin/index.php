@@ -21,7 +21,7 @@ if(isset($_POST['login']))
 <!DOCTYPE HTML>
 <html>
 <head>
-<title>MSMS | Login Page </title>
+<title>EDGE | Login Page </title>
 
 <script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); } </script>
 <!-- Bootstrap Core CSS -->
@@ -60,7 +60,7 @@ if(isset($_POST['login']))
 				<h3 class="title1">SignIn Page</h3>
 				<div class="widget-shadow">
 					<div class="login-top">
-						<h4>Welcome back to MSMS AdminPanel ! </h4>
+						<h4>Welcome back to EDGE AdminPanel ! </h4>
 					</div>
 					<div class="login-body">
 						<form role="form" method="post" action="">

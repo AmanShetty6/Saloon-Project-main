@@ -160,7 +160,7 @@
 			// Number - Pixel radius of the tooltip border
 			tooltipCornerRadius: 6,
 
-			// Number - Pixel offset from point x to tooltip edge
+			// Number - Pixel offset from point x to tooltip msms
 			tooltipXOffset: 10,
 
 			// String - Template string for single tooltips
@@ -3312,7 +3312,7 @@
 				lineColor: this.options.scaleLineColor,
 				angleLineColor : this.options.angleLineColor,
 				angleLineWidth : (this.options.angleShowLineOut) ? this.options.angleLineWidth : 0,
-				// Point labels at the edge of each line
+				// Point labels at the msms of each line
 				pointLabelFontColor : this.options.pointLabelFontColor,
 				pointLabelFontSize : this.options.pointLabelFontSize,
 				pointLabelFontFamily : this.options.pointLabelFontFamily,

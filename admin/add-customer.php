@@ -26,7 +26,7 @@ echo "<script>alert('Something Went Wrong. Please try again.');</script>";
 <!DOCTYPE HTML>
 <html>
 <head>
-<title>MSMS | Add Customers</title>
+<title>msms | Add Customers</title>
 
 <script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); } </script>
 <!-- Bootstrap Core CSS -->

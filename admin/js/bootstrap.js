@@ -1607,20 +1607,20 @@ if (typeof jQuery === 'undefined') {
     var viewportDimensions = this.getPosition(this.$viewport)
 
     if (/right|left/.test(placement)) {
-      var topEdgeOffset    = pos.top - viewportPadding - viewportDimensions.scroll
-      var bottomEdgeOffset = pos.top + viewportPadding - viewportDimensions.scroll + actualHeight
-      if (topEdgeOffset < viewportDimensions.top) { // top overflow
-        delta.top = viewportDimensions.top - topEdgeOffset
-      } else if (bottomEdgeOffset > viewportDimensions.top + viewportDimensions.height) { // bottom overflow
-        delta.top = viewportDimensions.top + viewportDimensions.height - bottomEdgeOffset
+      var topmsmsOffset    = pos.top - viewportPadding - viewportDimensions.scroll
+      var bottommsmsOffset = pos.top + viewportPadding - viewportDimensions.scroll + actualHeight
+      if (topmsmsOffset < viewportDimensions.top) { // top overflow
+        delta.top = viewportDimensions.top - topmsmsOffset
+      } else if (bottommsmsOffset > viewportDimensions.top + viewportDimensions.height) { // bottom overflow
+        delta.top = viewportDimensions.top + viewportDimensions.height - bottommsmsOffset
       }
     } else {
-      var leftEdgeOffset  = pos.left - viewportPadding
-      var rightEdgeOffset = pos.left + viewportPadding + actualWidth
-      if (leftEdgeOffset < viewportDimensions.left) { // left overflow
-        delta.left = viewportDimensions.left - leftEdgeOffset
-      } else if (rightEdgeOffset > viewportDimensions.width) { // right overflow
-        delta.left = viewportDimensions.left + viewportDimensions.width - rightEdgeOffset
+      var leftmsmsOffset  = pos.left - viewportPadding
+      var rightmsmsOffset = pos.left + viewportPadding + actualWidth
+      if (leftmsmsOffset < viewportDimensions.left) { // left overflow
+        delta.left = viewportDimensions.left - leftmsmsOffset
+      } else if (rightmsmsOffset > viewportDimensions.width) { // right overflow
+        delta.left = viewportDimensions.left + viewportDimensions.width - rightmsmsOffset
       }
     }
 

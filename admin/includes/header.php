@@ -6,7 +6,7 @@
         <!--logo -->
         <div class="logo">
           <a href="index.html">
-            <h1>MSMS</h1>
+            <h1>EDGE</h1>
             <span>AdminPanel</span>
           </a>
         </div>

@@ -86,7 +86,7 @@ while ($row=mysqli_fetch_array($ret)) {
                     <div class="row">
                         <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
                             <div class="copyright-content">
-                                <p> Men Salon Management System </p>
+                                <p>EDGE Men Salon  </p>
                             </div>
                         </div>
                     </div>

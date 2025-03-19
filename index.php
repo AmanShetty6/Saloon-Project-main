@@ -33,7 +33,7 @@ include('includes/dbconnection.php');
         <div class="container">
             <div class="row">
                 <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
-                    <h1 class="hero-title">Men's salon Management System</h1>
+                    <h1 class="hero-title">EDGE Men's salon </h1>
                     <p class="hero-text"><strong>Your Types. Your Style. Your Color.</strong> </p>
                     <a href="appointment.php" class="btn btn-default">Make an Appointment</a> </div>
             </div>
@@ -54,7 +54,7 @@ while ($row=mysqli_fetch_array($ret)) {
 
 ?>
                         <h1><?php  echo $row['PageTitle'];?></h1>
-                        <h5 class="small-title ">best experience ever</h5>
+                        <h5 class="small-title ">Best experience ever</h5>
                         <p><?php  echo $row['PageDescription'];?></p><?php } ?>
                          </div>
                 </div>

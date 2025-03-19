@@ -25,7 +25,7 @@ $query=mysqli_query($con,"delete from tblsubscriber where ID='$id'");
 <!DOCTYPE HTML>
 <html>
 <head>
-<title>MSMS || Subsrciber</title>
+<title>msms || Subsrciber</title>
 
 <script type="application/x-javascript"> addEventListener("load", function() { setTimeout(hideURLbar, 0); }, false); function hideURLbar(){ window.scrollTo(0,1); } </script>
 <!-- Bootstrap Core CSS -->
