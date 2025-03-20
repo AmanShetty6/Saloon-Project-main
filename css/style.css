@@ -3,11 +3,9 @@
 /* CSS Document */
 
 /*------------------------------------------------------------------
-
-Template Name:      Hair Salon Website Templates Free Download
 Version:            1.0.0
-Created Date:       30/03/2017 
-Author:             Jitu Chauhan 
+Created Date:       18/11/2024
+Author:             Aman B Shetty
 
 ------------------------------------------------------------------
 [CSS Table of contents]
@@ -370,7 +368,7 @@ label { }
 #navigation.align-center ul ul { text-align: left; }
 #navigation.align-right > ul > li { float: right; }
 #navigation > ul > li > a { padding: 20px; font-size: 13px; color: #18150d; text-decoration: none; font-weight: 500; text-transform: uppercase; }
-#navigation > ul > li:hover > a { color: #ffffff; background-color: #aa9144; }
+#navigation > ul > li:hover > a { color: #ffffff; background-color: #615f5a; }
 #navigation > ul > li.has-sub > a { padding-right: 32px; }
 
 /*#navigation > ul > li.has-sub > a:after {

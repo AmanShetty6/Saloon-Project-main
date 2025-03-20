@@ -11,7 +11,7 @@
 
   <div class=" sidebar" role="navigation">
             <div class="navbar-collapse">
-        <nav class="cbp-spmenu cbp-spmenu-vertical cbp-spmenu-left" id="cbp-spmenu-s1">
+        <nav class="cbp-spmenu cbp-spmenu-vertical cbp-spmenu-left " id="cbp-spmenu-s1">
           <ul class="nav" id="leftCol" style="margin-top:7% ;">
             <li>
               <a href="dashboard.php"><i class="fa fa-home nav_icon"></i>Dashboard</a>
