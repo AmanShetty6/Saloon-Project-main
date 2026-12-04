@@ -1,5 +1,9 @@
 <div align="center">
 
+<p align="center">
+  <img src="assets/edge-salon-banner.svg" alt="EDGE SALON management and customer experience platform" width="100%" />
+</p>
+
 # EDGE SALON
 ### Salon Services · Appointment Booking · Online Store
 
