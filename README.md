@@ -1,89 +1,138 @@
 <div align="center">
 
 # EDGE SALON
-
 ### Salon Services · Appointment Booking · Online Store
 
-A full-stack salon management and customer booking application built with Laravel and Vue 3.
+**A connected salon experience — from discovering services to booking appointments and shopping for products.**
 
-[![Laravel](https://img.shields.io/badge/Laravel-10-FF2D20?logo=laravel&logoColor=white)](https://laravel.com/)
-[![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4?logo=php&logoColor=white)](https://www.php.net/)
-[![Vue.js](https://img.shields.io/badge/Vue.js-3-4FC08D?logo=vuedotjs&logoColor=white)](https://vuejs.org/)
-[![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
-[![MySQL](https://img.shields.io/badge/Database-MySQL-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+<p>
+  <img src="https://img.shields.io/badge/Project-Full--Stack%20Web%20Application-172554?style=for-the-badge" alt="Full Stack Web Application">
+  <img src="https://img.shields.io/badge/Backend-Laravel%2010-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 10">
+  <img src="https://img.shields.io/badge/Frontend-Vue%203-42B883?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue 3">
+  <img src="https://img.shields.io/badge/Build-Vite%205-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite 5">
+  <img src="https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+</p>
+
+<p>
+  <a href="#-overview">Overview</a> •
+  <a href="#-key-features">Features</a> •
+  <a href="#-technology-stack">Tech Stack</a> •
+  <a href="#-architecture">Architecture</a> •
+  <a href="#-getting-started">Setup</a> •
+  <a href="#-screenshots">Screenshots</a>
+</p>
 
 </div>
 
 ---
 
-## Overview
+## ✨ Overview
 
-**EDGE SALON** is a web-based salon services and commerce application. It brings together customer account access, salon service discovery, appointment booking, team and gallery browsing, and an online product shopping workflow.
+**EDGE SALON** is a full-stack web application that brings salon discovery, appointment booking, customer accounts, and product shopping together in one place.
 
-The application is organized as two main parts:
+Customers can explore salon services, view the team and gallery, create an account, book appointments, check appointment status, browse products, manage a shopping cart, and access order and invoice-related pages.
 
-- **Backend:** Laravel 10 REST API, database operations, authentication, payment-related endpoints, and Filament integration.
-- **Frontend:** Vue 3 single-page application built with Vite, Vue Router, and a component-based structure.
+The application is built with **Laravel 10** on the backend and **Vue 3 + Vite** on the frontend. Laravel provides REST API endpoints, authentication support, database operations, and integrations, while the Vue single-page application delivers the customer-facing experience.
 
-The repository also contains database migrations for the application's core data model.
+> **Project focus:** a unified salon service and shopping experience, supported by a structured backend and a component-based frontend.
 
-## Features
+## 🚀 Key Features
 
-### Customer experience
+### 💇 Salon discovery
+- Browse salon services and individual service details.
+- Explore featured services and gallery images.
+- View team members and team-member details.
+- Access salon contact information through the contact page.
 
-- Customer registration and login
-- Forgot-password flow with OTP request and verification endpoints
-- Browse salon services and service details
-- Browse gallery images and team members
-- Book appointments and view appointment status
-- Access invoices and order history
-- Browse products and product details
-- Shopping cart, checkout, and order-status pages
-- Contact form
-- Customer notifications
+### 📅 Appointment booking
+- Customer registration and login.
+- Appointment booking workflow.
+- Appointment status page.
+- Appointment listing and management endpoints.
+- Appointment cancellation and rescheduling endpoints for authenticated users.
 
-### Store and payments
+### 🛍️ Online product store
+- Browse product catalogue and product details.
+- Product category and listing endpoints.
+- Add items to the shopping cart.
+- Update and remove cart items.
+- Apply or remove promo codes.
+- Proceed through checkout and view order status.
 
-- Product catalogue and product categories
-- Cart management and quantity updates
-- Promo-code application and removal endpoints
-- Order creation and order history
-- Razorpay order-creation integration
-- Invoice-related functionality
+### 🧾 Orders and invoices
+- View order history.
+- Access order details.
+- Invoice-related pages and API endpoints.
+- Razorpay order-creation integration.
 
-> Payment gateway credentials and provider-side configuration are required to use payment functionality. Never commit real keys or secrets.
+### 🔔 Customer account and notifications
+- Registration and login.
+- Forgot-password OTP request, verification, and reset endpoints.
+- Customer profile endpoint.
+- Customer notifications and mark-as-read functionality.
 
-### Administration and backend capabilities
+### 🛠️ Backend and administration foundation
+- Laravel REST API.
+- Laravel Sanctum authentication.
+- Filament 3 package included in the backend dependencies.
+- Database migrations for the application's data model.
+- Controllers covering appointments, authentication, carts, contact, gallery, invoices, notifications, orders, payments, products, promo codes, services, and teams.
 
-- Laravel backend with API routes
-- Filament 3 package included
-- Backend controllers for appointments, authentication, carts, contact, galleries, invoices, notifications, orders, payments, products, promo codes, services, and teams
-- Database migrations for users, services, galleries, teams, customers, appointments, invoices, products, carts, orders, payments, notifications, and related records
+*The availability of each feature depends on application configuration, authentication, database records, permissions, and required external integrations.*
 
-The exact availability of individual screens and actions depends on the configured routes, permissions, database records, and external services.
-
-## Technology Stack
+## 🧰 Technology Stack
 
 | Layer | Technologies |
 |---|---|
 | Backend | PHP 8.1+, Laravel 10 |
 | Frontend | Vue 3, Vite 5, Vue Router 4 |
 | Database | MySQL |
-| UI | Ant Design Vue, Bootstrap 5, Bootstrap Icons, Heroicons |
-| API requests | Axios |
+| UI components | Ant Design Vue, Bootstrap 5, Bootstrap Icons, Heroicons |
+| API communication | Axios |
 | Authentication | Laravel Sanctum |
 | Admin framework | Filament 3 |
-| Payments | Razorpay PHP SDK |
-| Realtime | Laravel Echo, Pusher, Laravel WebSockets package |
-| Reporting and documents | DomPDF, jsPDF, jsPDF-AutoTable |
+| Payment integration | Razorpay PHP SDK |
+| Realtime packages | Laravel Echo, Pusher, Laravel WebSockets package |
+| PDF and documents | DomPDF, jsPDF, jsPDF-AutoTable |
 | Charts | Apache ECharts |
-| Media | Spatie Laravel Media Library |
+| Media management | Spatie Laravel Media Library |
 
-## Project Structure
+## 🏗️ Architecture
+
+EDGE SALON uses a frontend–backend architecture. The Vue application communicates with Laravel through HTTP API requests, while Laravel handles application logic and database operations.
 
 ```text
-salon-project/
+┌────────────────────────────────────────────────┐
+│                  Vue 3 + Vite                  │
+│                                                │
+│  Home • Services • Booking • Gallery • Team    │
+│       Products • Cart • Checkout • Orders      │
+└───────────────────────┬────────────────────────┘
+                        │ HTTP / REST API
+                        ▼
+┌────────────────────────────────────────────────┐
+│                   Laravel 10                   │
+│                                                │
+│  Authentication • Services • Appointments     │
+│  Products • Cart • Orders • Payments           │
+│       Invoices • Notifications • Gallery       │
+└───────────────────────┬────────────────────────┘
+                        │ Eloquent / SQL
+                        ▼
+┌────────────────────────────────────────────────┐
+│                     MySQL                      │
+│           Application and customer data        │
+└────────────────────────────────────────────────┘
+
+             External integrations
+        Razorpay • SMTP • Pusher (optional)
+```
+
+## 📁 Project Structure
+
+```text
+Saloon-Project-main/
+│
 ├── salon-backend/
 │   ├── app/
 │   │   └── Http/
@@ -115,14 +164,16 @@ salon-project/
 │   ├── package.json
 │   └── vite.config.js
 │
+├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
-## Application Pages
+## 🧭 Application Pages
 
-The Vue router currently defines the following customer-facing pages:
+The Vue router defines customer-facing pages including:
 
-| Page | Route |
+| Area | Route |
 |---|---|
 | Home | `/` |
 | Services | `/services` |
@@ -134,8 +185,7 @@ The Vue router currently defines the following customer-facing pages:
 | Appointment status | `/status` |
 | Invoice | `/invoice` |
 | Order history | `/orders` |
-| Login | `/login` |
-| Registration | `/register` |
+| Login / Registration | `/login`, `/register` |
 | Products | `/products` |
 | Product details | `/products/:id` |
 | Cart | `/cart` |
@@ -144,33 +194,33 @@ The Vue router currently defines the following customer-facing pages:
 | Contact | `/contact` |
 | Forgot password | `/forgot-password` |
 
-Some routes require an authenticated customer session.
+Some routes require an authenticated customer session. The route definitions and authentication guard are maintained in `salon-frontend/src/router`.
 
-## Backend API
+## 🔌 Backend API
 
-The API is defined in `salon-backend/routes/api.php`. The routes include:
+The API routes are defined in `salon-backend/routes/api.php`.
 
-| Area | Example endpoints |
+| Module | Example endpoints |
 |---|---|
 | Authentication | `POST /api/register`, `POST /api/login` |
-| Password recovery | `POST /api/forgot-password/request-otp`, `/verify-otp`, `/reset` |
+| Password recovery | OTP request, verification, and reset endpoints |
 | Services | `GET /api/services`, `GET /api/services/{id}` |
-| Featured content | `GET /api/featured-services`, `/featured-gallery`, `/featured-teams`, `/featured-products` |
-| Gallery and team | `GET /api/gallery-images`, `GET /api/team-members` |
+| Featured content | Featured services, gallery, teams, and products |
+| Gallery and team | Gallery images, team members, team details |
 | Products | `GET /api/products`, `GET /api/products/{id}` |
-| Appointments | `POST /api/store-appointment`, `GET /api/appointments` |
-| Cart | `GET /api/cart`, `POST /api/cart`, `PUT /api/cart/{item}` |
-| Orders | `POST /api/store/orders`, `GET /api/orders` |
+| Appointments | Store appointment, list, cancel, and reschedule |
+| Cart | Read, add, update, remove, and count cart items |
+| Orders | Create orders, list orders, and retrieve order details |
 | Payments | `POST /api/create-razorpay-order` |
-| Invoices | `GET /api/invoices` |
-| Notifications | `GET /api/user/notifications` |
+| Invoices | Invoice listing endpoints |
+| Notifications | List notifications and mark them as read |
 | Contact | `POST /api/contact` |
 
-Several routes are protected by Laravel Sanctum authentication. Refer to `routes/api.php` for the complete route definitions and HTTP methods.
+Several customer and commerce routes are protected by Laravel Sanctum. Refer to `salon-backend/routes/api.php` for the complete route definitions and HTTP methods.
 
-## Getting Started
+## ⚙️ Getting Started
 
-Follow these instructions to run the application locally on Windows.
+The following instructions describe a local Windows setup using PowerShell and MySQL. XAMPP can be used to run MySQL and provide PHP.
 
 ### Prerequisites
 
@@ -179,44 +229,44 @@ Install the following:
 - PHP 8.1 or later
 - Composer
 - Node.js and npm
-- MySQL (XAMPP can be used on Windows)
+- MySQL (XAMPP is suitable for local development)
 - Git
 
-The versions used during local setup included PHP 8.2, Laravel 10.48, Composer 2.8, and Node.js/npm. Other compatible versions may work depending on package requirements.
+The project was tested in a local environment with PHP 8.2, Laravel 10.48, Composer 2.8, and Node.js/npm. Compatible versions may vary according to package requirements.
 
 ### 1. Clone the repository
 
-```bash
+```powershell
 git clone https://github.com/AmanShetty6/Saloon-Project-main.git
 cd Saloon-Project-main
 ```
 
-### 2. Configure the Laravel backend
+### 2. Install backend dependencies
 
-```bash
+```powershell
 cd salon-backend
 composer install
 ```
 
 Create your local environment file:
 
-```bash
-copy .env.example .env
-```
-
-On PowerShell, the equivalent is:
-
 ```powershell
 Copy-Item .env.example .env
 ```
 
-Generate an application key:
+Generate the Laravel application key:
 
-```bash
+```powershell
 php artisan key:generate
 ```
 
-Open `salon-backend/.env` and configure the local application and database settings. For a typical XAMPP MySQL setup, the relevant values may look like:
+### 3. Configure the database
+
+Start MySQL from XAMPP or your local MySQL service.
+
+Create a database named `saloon` using phpMyAdmin or the MySQL command line. Then configure `salon-backend/.env` with your own local database settings.
+
+Example for a default local XAMPP setup:
 
 ```dotenv
 APP_NAME="EDGE SALON"
@@ -232,94 +282,93 @@ DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Use the database name, username, and password configured on your own machine. The example above assumes a local XAMPP installation with the default root account and no password; change it if your MySQL setup differs.
-
-### 3. Create the database
-
-Start MySQL from XAMPP or your local MySQL service.
-
-Create an empty database named `saloon` using phpMyAdmin or the MySQL command line. Ensure that the database name matches `DB_DATABASE` in `.env`.
+The example assumes a local MySQL root account without a password. Change the values if your local MySQL configuration is different.
 
 ### 4. Run database migrations
 
-From `salon-backend`, run:
+From the `salon-backend` directory:
 
-```bash
+```powershell
 php artisan migrate
 ```
 
-This creates the database tables defined by the migration files.
+This creates the tables defined by the migration files.
 
-The repository's `DatabaseSeeder.php` currently contains no active sample-data insertion statements. The application may therefore need records to be added through its available application workflows or administrative tools.
+The current `DatabaseSeeder.php` contains no active sample-data insertion statements. A newly created database may therefore be empty until records are added through the application's available workflows or administrative tools.
 
-Do not use `php artisan migrate:fresh` on a database containing data you need to preserve: it drops existing tables before rebuilding them.
+> **Important:** Avoid `php artisan migrate:fresh` if the database contains data you need. It drops existing tables before rebuilding them.
 
-### 5. Start the backend
+### 5. Start the Laravel backend
 
-```bash
+```powershell
 php artisan serve
 ```
 
-By default, Laravel serves the backend at:
+The backend is normally available at:
 
 ```text
 http://127.0.0.1:8000
 ```
 
-Keep this terminal running.
+Keep this terminal window open.
 
-### 6. Install and start the frontend
+### 6. Install and start the Vue frontend
 
-Open a second terminal:
+Open a second PowerShell window and navigate to the frontend:
 
-```bash
-cd salon-frontend
+```powershell
+cd path\to\Saloon-Project-main\salon-frontend
 npm install
 npm run dev
 ```
 
-Vite prints the local frontend URL in the terminal (commonly `http://localhost:5173`).
+Vite prints the frontend development URL in the terminal, commonly:
 
-Keep this terminal running as well.
+```text
+http://localhost:5173
+```
 
-### 7. Configure integrations
+Keep this terminal window open as well.
 
-Depending on the features you intend to use, configure the relevant environment values in the backend `.env` file:
+### 7. Configure optional integrations
 
-- SMTP mail settings for email delivery and OTP workflows
-- Razorpay credentials for payment processing
-- Pusher/broadcasting settings for realtime features
-- Redis or other services only if enabled by your local configuration
+Configure the integrations you intend to use in the backend `.env` file:
 
-Use test credentials while developing. Do not commit `.env` files, private keys, passwords, or production credentials.
+- **SMTP:** email delivery and OTP workflows.
+- **Razorpay:** payment processing.
+- **Pusher / broadcasting:** realtime features, if enabled.
+- **Redis:** only if required by your local configuration.
 
-## Admin Access
+Use test credentials during development. Never commit real credentials or private keys.
 
-The backend dependencies include Filament 3. If the Filament panel is enabled and configured in the application, an authorized administrator can be created with:
+## 🛠️ Admin Access
 
-```bash
+The backend dependencies include Filament 3. If the Filament panel is enabled and configured, an administrator account can be created with:
+
+```powershell
 php artisan make:filament-user
 ```
 
 Follow the prompts to enter the administrator's name, email, and password. The default Filament panel path is commonly `/admin`, but confirm the panel configuration in the project before relying on that URL.
 
-Creating a Filament user does not automatically configure every application role or permission. Follow the project's configured authorization rules.
+Creating a Filament user does not automatically configure every application role or permission. Follow the authorization rules configured in the project.
 
-## Environment and Security
+## 🔐 Security Notes
 
 - Keep `.env` files private and out of version control.
 - Use `.env.example` only as a template with placeholder values.
-- Never publish database passwords, application keys, SMTP passwords, Razorpay secrets, or Pusher secrets.
-- Use test payment credentials for local development.
+- Never publish application keys, database passwords, SMTP passwords, Razorpay secrets, or Pusher credentials.
+- Use test payment credentials during local development.
 - Set `APP_DEBUG=false` in production.
 - Configure HTTPS, secure cookies, trusted domains, and production database credentials before deployment.
-- Review authorization and validation rules before exposing the application publicly.
+- Review authentication, authorization, validation, and access-control rules before making the application publicly available.
+- Use fictional data in screenshots and demonstrations; do not expose customer personal information.
 
-## Screenshots
+## 🖼️ Screenshots
 
-Screenshots can be added here to showcase the customer website, booking flow, product store, and administrative interface.
+Add screenshots from the running application to help visitors understand the customer experience.
 
-Suggested repository location:
+Suggested screenshot structure:
 
 ```text
 docs/
@@ -327,32 +376,33 @@ docs/
     ├── home.png
     ├── services.png
     ├── booking.png
+    ├── gallery.png
     ├── products.png
-    └── admin.png
+    ├── cart-checkout.png
+    └── admin-panel.png
 ```
 
-Replace these suggested names with actual screenshots captured from the running application. Do not add customer personal information or sensitive records to screenshots.
+Replace these suggested filenames with real screenshots before embedding them in this section.
 
-## Development Notes
+## 🧪 Development Notes
 
 - Backend dependencies are managed with Composer.
 - Frontend dependencies are managed with npm.
-- Backend routes are defined in `salon-backend/routes`.
-- Frontend navigation is defined in `salon-frontend/src/router`.
+- API routes are maintained in `salon-backend/routes`.
+- Frontend navigation is maintained in `salon-frontend/src/router`.
 - Database schema changes are maintained in `salon-backend/database/migrations`.
+- Do not commit `node_modules`, `vendor`, build output, local environment files, or secrets.
 
-## Contributing
+## 🤝 Contributing
 
-Contributions and suggestions are welcome.
+Suggestions and contributions are welcome.
 
 1. Fork the repository.
 2. Create a feature branch.
 3. Make and test your changes.
-4. Submit a pull request describing the changes.
+4. Submit a pull request with a clear description.
 
-Please avoid committing generated dependencies, build output, local environment files, or secrets.
-
-## License
+## 📄 License
 
 This project is distributed under the MIT License. See the [`LICENSE`](LICENSE) file for details.
 
@@ -362,6 +412,6 @@ This project is distributed under the MIT License. See the [`LICENSE`](LICENSE) 
 
 **EDGE SALON**
 
-*Salon services and shopping in one place.*
+*Discover services. Book with ease. Shop in one place.*
 
 </div>
