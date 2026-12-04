@@ -1,0 +1,24 @@
+# Environment files and secrets
+salon-backend/.env
+salon-backend/commands.env
+salon-frontend/.env
+**/.env.local
+**/.env.production
+
+# Dependencies
+salon-backend/vendor/
+salon-backend/node_modules/
+salon-frontend/node_modules/
+
+# Build output
+salon-frontend/dist/
+salon-backend/public/build/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
